@@ -1,16 +1,19 @@
-## Hi there 👋
+# Darrell R. Seale
 
-<!--
-**skidog001/skidog001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+U.S. Air Force veteran, retired international business development executive with Lockheed Martin, and PADI/SDI scuba instructor based in Abu Dhabi, UAE, and Trophy Club, Texas.
 
-Here are some ideas to get you started:
+- 🌍 142 countries, all 50 U.S. states and all seven continents
+- 🤿 Scuba instructor since 1999, 2,500+ dives, underwater videographer
+- 🎖️ Co-founder of Patriot Divers (2013–2018), scuba programs for wounded and disabled veterans
+- 🧠 Mensa member
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Find me online
+
+- **Website:** [darrellseale.com](https://www.darrellseale.com/)
+- **Profile:** [darrellseale.net](https://darrellseale.net/)
+- **Scuba diving:** [darrellsealescubadiving.com](https://darrellsealescubadiving.com/)
+- **Travel:** [darrellsealetravels.com](https://darrellsealetravels.com/)
+- **LinkedIn:** [linkedin.com/in/darrellseale](https://www.linkedin.com/in/darrellseale/)
+- **YouTube:** [@DarrellSeale-globaltraveler](https://www.youtube.com/@DarrellSeale-globaltraveler)
+- **Instagram:** [@nomad.darrell](https://www.instagram.com/nomad.darrell/)
+- **Facebook:** [darrell.seale](https://www.facebook.com/darrell.seale)
