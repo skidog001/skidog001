@@ -2,7 +2,7 @@
 
 U.S. Air Force veteran, retired international business development executive with Lockheed Martin, and PADI/SDI scuba instructor based in Abu Dhabi, UAE, and Trophy Club, Texas.
 
-- 🌍 142 countries, all 50 U.S. states and all seven continents
+- 🌍 144 countries and territories, all 50 U.S. states and all seven continents
 - 🤿 Scuba instructor since 1999, 2,500+ dives, underwater videographer
 - 🎖️ Co-founder of Patriot Divers (2013–2018), scuba programs for wounded and disabled veterans
 - 🧠 Mensa member
